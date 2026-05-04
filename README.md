@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Kunal Maini 👋  
 
-<!--
-**Kunalmaini2205/Kunalmaini2205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Software Engineer | MERN Stack Developer  
+💻 Building scalable web apps with clean UI/UX & performance focus  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** C++, Python, Java, C  
+- **Frontend:** React, HTML, CSS, Tailwind  
+- **Backend:** Node.js, Express  
+- **Database:** MongoDB, PostgreSQL  
+- **Tools:** Git, GitHub, Figma, Vercel  
+
+---
+
+## 🚀 Projects
+
+### 🔹 QuickCourt – Sports Venue Manager  
+- Discover & book sports venues, join community games  
+- Role-based system for players & facility owners  
+- Real-time booking system using WebSocket  
+
+**Tech:** React, Node.js, MongoDB, Tailwind, JWT  
+🔗 Live: (add your link here)
+
+---
+
+### 🔹 ManageX – Task & Operations System  
+- Role-based task management system  
+- Increased workflow efficiency by 60% across teams  
+- CI/CD deployed with 99% uptime  
+
+**Tech:** React, Node.js, PostgreSQL, Tailwind  
+🔗 Live: (add your link here)
+
+---
+
+## 📊 GitHub Stats
+![Kunal's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kunalmaini2205&show_icons=true&theme=tokyonight)
+
+---
+
+## 🌐 Connect with Me
+- 💼 LinkedIn: https://www.linkedin.com/in/kunalmaini08/  
+- 💻 GitHub: https://github.com/Kunalmaini2205  
+- 📧 Email: kunal.maini20@gmail.com  
+
+---
+
+⭐ Always learning, building, and improving every day
