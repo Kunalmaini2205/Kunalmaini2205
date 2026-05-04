@@ -22,7 +22,7 @@
 - Real-time booking system using WebSocket  
 
 **Tech:** React, Node.js, MongoDB, Tailwind, JWT  
-🔗 Live: (add your link here)
+🔗 Live: (https://quickcourt.vercel.app/)
 
 ---
 
@@ -32,7 +32,7 @@
 - CI/CD deployed with 99% uptime  
 
 **Tech:** React, Node.js, PostgreSQL, Tailwind  
-🔗 Live: (add your link here)
+🔗 Live: (https://task-manager-flax-xi.vercel.app/)
 
 ---
 
